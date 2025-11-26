@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedido en camino</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #fbeec1 0%, #f5deb3 100%);
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  color: #4b2e05;
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 2.2em;
+  animation: fadeIn 2s ease forwards;
+}
+
+#camion {
+  width: 150px;
+  height: 100px;
+  background: url('https://cdn-icons-png.flaticon.com/512/2331/2331970.png') no-repeat center/contain;
+  position: relative;
+  animation: mover 4s linear infinite;
+}
+
+@keyframes mover {
+  0% { transform: translateX(-120%); }
+  100% { transform: translateX(120%); }
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+</style>
+</head>
+<body>
+  <h1>🚚 ¡Tu pedido está en camino!</h1>
+  <div id="camion"></div>
+</body>
+</html>
